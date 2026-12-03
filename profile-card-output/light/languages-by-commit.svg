@@ -8,24 +8,24 @@
 <text x="466" y="90" text-anchor="end" font-size="11" font-family="system-ui, sans-serif" font-weight="600" fill="#57606a">SHARE</text>
 <defs><clipPath id="language-label-region"><rect x="24" y="102" width="326" height="248"/></clipPath></defs>
 <circle cx="621" cy="183" r="94" fill="none" stroke="#f0f2f5" stroke-width="40"/>
-<path d="M 621.000000 89.000000 A 94 94 0 0 1 652.188670 271.675063" fill="none" stroke="#3178c6" stroke-width="40"/>
-<path d="M 652.188670 271.675063 A 94 94 0 0 1 533.919874 147.601531" fill="none" stroke="#f1e05a" stroke-width="40"/>
-<path d="M 533.919874 147.601531 A 94 94 0 0 1 579.153823 98.828167" fill="none" stroke="#dea584" stroke-width="40"/>
-<path d="M 579.153823 98.828167 A 94 94 0 0 1 597.366936 92.019352" fill="none" stroke="#e34c26" stroke-width="40"/>
-<path d="M 597.366936 92.019352 A 94 94 0 0 1 606.358689 90.147256" fill="none" stroke="#244776" stroke-width="40"/>
-<path d="M 606.358689 90.147256 A 94 94 0 0 1 614.389934 89.232697" fill="none" stroke="#663399" stroke-width="40"/>
-<path d="M 614.389934 89.232697 A 94 94 0 0 1 618.427617 89.035204" fill="none" stroke="#ffc200" stroke-width="40"/>
-<path d="M 618.427617 89.035204 A 94 94 0 0 1 621.000000 89.000000" fill="none" stroke="#499886" stroke-width="40"/>
-<text x="621" y="184" text-anchor="middle" font-size="22" font-family="system-ui, sans-serif" font-weight="650" fill="#1f2328">1,607</text>
+<path d="M 621.000000 89.000000 A 94 94 0 0 1 652.268453 271.646962" fill="none" stroke="#3178c6" stroke-width="40"/>
+<path d="M 652.268453 271.646962 A 94 94 0 0 1 534.050537 147.281785" fill="none" stroke="#f1e05a" stroke-width="40"/>
+<path d="M 534.050537 147.281785 A 94 94 0 0 1 579.274319 98.768370" fill="none" stroke="#dea584" stroke-width="40"/>
+<path d="M 579.274319 98.768370 A 94 94 0 0 1 597.438662 92.000751" fill="none" stroke="#e34c26" stroke-width="40"/>
+<path d="M 597.438662 92.000751 A 94 94 0 0 1 606.403734 90.140165" fill="none" stroke="#244776" stroke-width="40"/>
+<path d="M 606.403734 90.140165 A 94 94 0 0 1 614.410403 89.231257" fill="none" stroke="#663399" stroke-width="40"/>
+<path d="M 614.410403 89.231257 A 94 94 0 0 1 618.435594 89.034986" fill="none" stroke="#ffc200" stroke-width="40"/>
+<path d="M 618.435594 89.034986 A 94 94 0 0 1 621.000000 89.000000" fill="none" stroke="#499886" stroke-width="40"/>
+<text x="621" y="184" text-anchor="middle" font-size="22" font-family="system-ui, sans-serif" font-weight="650" fill="#1f2328">1,612</text>
 <text x="621" y="206" text-anchor="middle" font-size="12" font-family="system-ui, sans-serif" fill="#57606a">commits</text>
 <rect x="24" y="107" width="12" height="12" rx="2" fill="#3178c6"/>
 <text x="45" y="120" clip-path="url(#language-label-region)" font-size="14" font-family="system-ui, sans-serif" fill="#1f2328"><title>TypeScript</title>TypeScript</text>
-<text x="374" y="120" text-anchor="end" font-size="14" font-family="system-ui, sans-serif" fill="#1f2328">717</text>
+<text x="374" y="120" text-anchor="end" font-size="14" font-family="system-ui, sans-serif" fill="#1f2328">719</text>
 <text x="466" y="120" text-anchor="end" font-size="14" font-family="system-ui, sans-serif" fill="#57606a">44.6%</text>
 <rect x="24" y="138" width="12" height="12" rx="2" fill="#f1e05a"/>
 <text x="45" y="151" clip-path="url(#language-label-region)" font-size="14" font-family="system-ui, sans-serif" fill="#1f2328"><title>JavaScript</title>JavaScript</text>
-<text x="374" y="151" text-anchor="end" font-size="14" font-family="system-ui, sans-serif" fill="#1f2328">587</text>
-<text x="466" y="151" text-anchor="end" font-size="14" font-family="system-ui, sans-serif" fill="#57606a">36.5%</text>
+<text x="374" y="151" text-anchor="end" font-size="14" font-family="system-ui, sans-serif" fill="#1f2328">590</text>
+<text x="466" y="151" text-anchor="end" font-size="14" font-family="system-ui, sans-serif" fill="#57606a">36.6%</text>
 <rect x="24" y="169" width="12" height="12" rx="2" fill="#dea584"/>
 <text x="45" y="182" clip-path="url(#language-label-region)" font-size="14" font-family="system-ui, sans-serif" fill="#1f2328"><title>Rust</title>Rust</text>
 <text x="374" y="182" text-anchor="end" font-size="14" font-family="system-ui, sans-serif" fill="#1f2328">185</text>
